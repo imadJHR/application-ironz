@@ -2,6 +2,7 @@ import { Brand } from "@/components/brand";
 import { money, shortDate } from "@/lib/utils";
 import { montantEnLettres } from "@/lib/lettres";
 import type { PrintDocument } from "./document-data";
+import { formatDeliveredQuantity } from "./delivery-quantity";
 const titles = {
   QUOTE: "Devis",
   ORDER: "Bon de commande",
@@ -222,6 +223,19 @@ export function CommercialPrint({
           ))}
         </tbody>
       </table>
+      {delivery && (
+        <div
+          className="print-totals"
+          style={{ maxWidth: "none", marginTop: 0, borderRadius: 0 }}
+        >
+          <div className="totals-row">
+            <strong>TOTAL QUANTITÉ LIVRÉE</strong>
+            <strong style={{ textAlign: "right", overflowWrap: "anywhere" }}>
+              {formatDeliveredQuantity(doc.items)}
+            </strong>
+          </div>
+        </div>
+      )}
       {(!delivery || valuedDelivery) && (
         <div className="print-totals">
           {[
