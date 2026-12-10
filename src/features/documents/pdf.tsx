@@ -7,6 +7,7 @@ import {
   StyleSheet,
 } from "@react-pdf/renderer";
 import type { PrintDocument } from "./document-data";
+import { formatDeliveredQuantity } from "./delivery-quantity";
 import { statusLabels } from "@/lib/business";
 import { montantEnLettres } from "@/lib/lettres";
 import { money, shortDate } from "@/lib/utils";
@@ -70,6 +71,16 @@ const styles = StyleSheet.create({
   rowAlt: { backgroundColor: "#fffdf2" },
   itemName: { fontFamily: "Helvetica-Bold", fontSize: 9, marginBottom: 2 },
   description: { fontSize: 8, color: "#111111", lineHeight: 1.5 },
+  deliveryTotal: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    backgroundColor: "#f2ce00",
+    color: "#111111",
+    paddingVertical: 10,
+    paddingHorizontal: 7,
+    fontFamily: "Helvetica-Bold",
+    fontSize: 9,
+  },
   totals: {
     width: 230,
     alignSelf: "flex-end",
@@ -504,6 +515,14 @@ export function CommercialPdf({
               ))}
           </View>
         ))}
+        {delivery && (
+          <View style={styles.deliveryTotal} wrap={false}>
+            <Text style={{ width: "42%" }}>TOTAL QUANTITÉ LIVRÉE</Text>
+            <Text style={{ width: "58%", textAlign: "right" }}>
+              {formatDeliveredQuantity(doc.items)}
+            </Text>
+          </View>
+        )}
         {(!delivery || valuedDelivery) && (
           <View style={styles.totals} wrap={false}>
             {[
