@@ -1,5 +1,10 @@
 # CHANGELOG — IRONZ Gestion (desktop)
 
+## 0.1.3 — Quantités sur les bons de livraison
+
+- Affichage du total des quantités livrées sous les articles dans les PDF client et interne ainsi que dans l’impression directe. Les unités différentes restent séparées.
+- Aucun changement de schéma SQLite ni des montants financiers.
+
 ## 0.1.2 — Mise à jour intégrée
 
 - Dans l’application Windows, « Paramètres → Mises à jour » télécharge et vérifie l’installateur officiel. « Installer et redémarrer » lance l’installation après confirmation.

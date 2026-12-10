@@ -1,11 +1,11 @@
   ┌─────────────────────────────────────────────────────────────┐
-  │  IRONZ GESTION — Version 0.1.2 (Windows, monoposte)         │
+  │  IRONZ GESTION — Version 0.1.3 (Windows, monoposte)         │
   │  Notice d'installation et de sauvegarde des données         │
   └─────────────────────────────────────────────────────────────┘
 
 1. INSTALLATION
 ---------------
-• Double-cliquez sur : IRONZ-Gestion-Setup-0.1.2.exe
+• Double-cliquez sur : IRONZ-Gestion-Setup-0.1.3.exe
 • Aucun droit administrateur n'est nécessaire (installation par
   utilisateur).
 • Choisissez l'emplacement d'installation (par défaut :
@@ -117,7 +117,7 @@
 8. MISES À JOUR
 ---------------
 • Depuis une version antérieure à la 0.1.2, fermez IRONZ Gestion
-  et lancez une fois l'installateur 0.1.2. Une installation
+  et lancez une fois l'installateur 0.1.3. Une installation
   par-dessus la version actuelle conserve vos données.
 • Dans l'application : "Paramètres" ▸ "Mises à jour" :
     - la version installée est affichée ;
@@ -130,4 +130,4 @@
 • Sans Internet : "Connexion Internet indisponible" — toutes les
   fonctions continuent de fonctionner hors ligne.
 
-── IRONZ — Notice de livraison v0.1.2 ──
+── IRONZ — Notice de livraison v0.1.3 ──
